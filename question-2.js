@@ -7,3 +7,8 @@ const students = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+const filterTotalScore = students
+  .filter((student) => student.score > 50)
+  .map((student) => (student.score *= 1.1))
+  .reduce((acc, cur) => acc + cur, 0);
+console.log(`Total score is ${filterTotalScore}`);
